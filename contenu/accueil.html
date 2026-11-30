@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rezo — Les zones à forte demande pour chauffeurs VTC et moto-taxi</title>
+<meta name="description" content="Course terminée ? Appuie sur Scan : Rezo te montre les zones à forte demande autour de toi, classées par niveau de demande, et lance l'itinéraire. Pour chauffeurs VTC et moto-taxi en Île-de-France. 3 jours d'essai gratuit.">
+<link rel="canonical" href="https://VOTRE-DOMAINE.fr/">
+<meta name="theme-color" content="#0B3B83">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Rezo">
+<meta property="og:title" content="Rezo — Gagne plus sur chaque heure au volant">
+<meta property="og:description" content="Les zones à forte demande autour de toi, classées par niveau de demande. Pour chauffeurs VTC et moto-taxi.">
+<meta property="og:url" content="https://VOTRE-DOMAINE.fr/">
+<meta property="og:image" content="https://VOTRE-DOMAINE.fr/assets/apercu.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MobileApplication","name":"Rezo","operatingSystem":"iOS, Android","applicationCategory":"BusinessApplication","inLanguage":"fr","description":"Application pour chauffeurs VTC et moto-taxi : zones à forte demande à proximité, classées par niveau de demande, avec lancement de l'itinéraire.","url":"https://VOTRE-DOMAINE.fr/","areaServed":"Île-de-France"}
+</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-train" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3.1V7a4 4 0 0 0 8 0V3.1"/><path d="m9 15-1-1"/><path d="m15 15 1-1"/><path d="M9 19c-2.8 0-5-2.2-5-5v-4a8 8 0 0 1 16 0v4c0 2.8-2.2 5-5 5Z"/><path d="m8 19-2 3"/><path d="m16 19 2 3"/></symbol>
+    <symbol id="i-music" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+    <symbol id="i-plane" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m22 7-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5v14"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-radar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.3" fill="currentColor"/></symbol>
+    <symbol id="i-nav" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 22 2l-9 19-2-8-8-2z"/></symbol>
+    <symbol id="i-bookmark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></symbol>
+    <symbol id="i-car" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13l2-5a2 2 0 0 1 1.9-1.4h10.2A2 2 0 0 1 19 8l2 5v4H3z"/><path d="M6 17v2M18 17v2"/><circle cx="7.5" cy="13.5" r=".8"/><circle cx="16.5" cy="13.5" r=".8"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2.5"/><path d="M12 18h.01"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14.2-8.5a1 1 0 0 0 0-1.72L6.5 2.64A1 1 0 0 0 5 3.5z"/></symbol>
+    <symbol id="i-speaker" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></symbol>
+    <symbol id="i-logo" viewBox="0 0 34 34"><rect width="34" height="34" rx="10" fill="#0B3B83"/><circle cx="17" cy="17" r="3.4" fill="#fff"/><path d="M17 9.5a7.5 7.5 0 0 1 7.5 7.5M17 4.8A12.2 12.2 0 0 1 29.2 17" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M17 24.5A7.5 7.5 0 0 1 9.5 17" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2.6" stroke-linecap="round"/></symbol>
+  </defs>
+</svg>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="logo" href="./" aria-label="Rezo, accueil"><svg aria-hidden="true"><use href="#i-logo"/></svg>Rezo</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#comment">Comment ça marche</a>
+      <a href="#score">Les niveaux</a>
+      <a href="#tarif">Essai gratuit</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-ink btn-sm" href="#telecharger" data-store-auto>Télécharger</a>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="h1">
+    <svg class="hero-map" viewBox="0 0 1440 820" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <rect width="1440" height="820" fill="#ECEEF4"/>
+      <g fill="#DCEBD8"><path d="M40 90l170-60 70 150-150 90z"/><path d="M1180 40l160-20 40 140-150 40z"/><path d="M1240 560l160-30 40 170-170 30z"/><path d="M90 640l150-40 50 150-160 40z"/></g>
+      <path d="M-40 420C140 380 300 470 420 520s300 40 420-30 260-120 420-40 220 150 260 160" fill="none" stroke="#C9DCF3" stroke-width="34" stroke-linecap="round"/>
+      <g fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"><path d="M-20 120C200 160 420 110 700 150s520 60 760 20"/><path d="M-20 300C240 280 480 330 760 300s460-40 700 10"/><path d="M-20 640C260 600 520 680 820 650s440-60 640-20"/><path d="M180-20C200 200 170 420 230 620s20 200 0 240"/><path d="M560-20C540 220 600 440 560 860"/><path d="M980-20c20 240-20 440 30 640s-10 200 0 220"/><path d="M1300-20c-30 260 20 520-20 860"/></g>
+      <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"><path d="M0 220l380-40"/><path d="M640 240l520-40"/><path d="M380 40l30 360"/><path d="M820 80l40 260"/><path d="M0 520l420-30"/><path d="M700 560l500 180"/><path d="M240 760l700 20"/><path d="M1080 360l340-20"/></g>
+      <g fill="none" stroke="#B4BFDA" stroke-width="6" stroke-linecap="round"><path d="M-20 470c300-30 700-40 1480-90"/><path d="M780-20c10 300 40 560 20 860"/></g>
+    </svg>
+    <div class="wrap">
+      <div class="hero-copy">
+        <span class="eyebrow"><i></i>Pour les chauffeurs VTC et moto-taxi</span>
+        <h1 id="h1">Gagne plus sur chaque heure au volant.</h1>
+        <p class="lead">Course terminée ? Appuie sur Scan. Rezo te montre les zones à forte demande autour de toi, classées par niveau de demande, et lance l'itinéraire en un appui.</p>
+        <div class="stores">
+          <a class="store" href="#telecharger" data-store="ios"><svg aria-hidden="true"><use href="#i-phone"/></svg><span><small>Télécharger dans</small><b>l'App Store</b></span></a>
+          <a class="store" href="#telecharger" data-store="android"><svg aria-hidden="true"><use href="#i-play"/></svg><span><small>Disponible sur</small><b>Google Play</b></span></a>
+        </div>
+        <p class="trial">3 jours d'essai gratuit · sans engagement</p>
+      </div>
+
+      <div class="hero-visual">
+        <div class="phone" role="img" aria-label="Écran Rezo : résultats du scan, Gare du Nord en tête au niveau Rush">
+          <div class="screen">
+            <span class="notch"></span>
+            <svg viewBox="0 0 390 844" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <rect width="390" height="844" fill="#ECEEF4"/>
+              <path d="M-20 120 90 60l50 90-80 80z" fill="#D3E9CF"/><path d="M250 30l80-15 30 85-70 25z" fill="#D3E9CF"/>
+              <path d="M-20 300c80-20 140 40 190 80s90 90 60 180-80 140 30 200 120 30 160 20" fill="none" stroke="#BBD5F3" stroke-width="20" stroke-linecap="round"/>
+              <g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M-10 60c90 30 170 10 270 35s100 25 140 15"/><path d="M-10 170c80-10 160 20 240 15s110-15 170 15"/><path d="M30-10c10 130 0 250 30 370s20 200-20 500"/><path d="M120-10c-10 150 10 270 0 390"/><path d="M330-10c10 160 30 310 20 430s-30 220 10 440"/><path d="M-10 380c110-10 230-30 410-50"/><path d="M60 300l90-40 90-30 60 20"/></g>
+              <g fill="none" stroke="#A8B5D4" stroke-width="3.5" stroke-linecap="round"><path d="M-10 455c120-15 270-25 410-60"/><path d="M190-10c5 190 25 410 15 870"/><path d="M-10 90c130 40 230 70 310 160s80 170 100 190"/></g>
+              <defs><radialGradient id="hz"><stop offset="0" stop-color="#0B3B83" stop-opacity=".45"/><stop offset="1" stop-color="#0B3B83" stop-opacity="0"/></radialGradient></defs>
+              <circle cx="255" cy="290" r="78" fill="url(#hz)"/><circle cx="232" cy="150" r="64" fill="url(#hz)"/><circle cx="338" cy="300" r="48" fill="url(#hz)" opacity=".75"/><circle cx="150" cy="320" r="44" fill="url(#hz)" opacity=".7"/>
+              <g font-family="DM Sans,sans-serif" font-size="13" font-weight="600" fill="#5F6675" paint-order="stroke" stroke="#ECEEF4" stroke-width="3"><text x="18" y="212">Saint-Ouen</text><text x="276" y="196">Aubervilliers</text><text x="22" y="292">Paris 18e</text></g>
+            </svg>
+            <div class="s-top">
+              <span class="s-round"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span>
+              <span class="s-pill"><i></i>5 zones · 23:12</span>
+              <span class="s-round"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.6-6.4L21 8"/><path d="M21 3v5h-5"/></svg></span>
+            </div>
+            <span class="me"><svg viewBox="0 0 24 24" fill="#0B3B83" aria-hidden="true"><path d="M12 2 4.5 20.3l.7.7L12 18l6.8 3 .7-.7z"/></svg></span>
+            <span class="chip lv-rush" style="left:65%;top:34%;animation-delay:.2s"><svg aria-hidden="true"><use href="#i-up"/></svg>Rush</span>
+            <span class="chip lv-chaud" style="left:59%;top:18%;animation-delay:.35s">Chaud</span>
+            <span class="chip lv-anime" style="left:86%;top:36%;animation-delay:.5s">Animé</span>
+            <span class="chip lv-actif" style="left:39%;top:38%;animation-delay:.65s">Actif</span>
+            <div class="sheet">
+              <div class="grab"></div>
+              <h3>Zones chaudes</h3>
+              <p class="sub">Autour de toi · rayon 10 km · VTC</p>
+              <div class="row"><span class="ico" style="color:#0B3B83"><svg aria-hidden="true"><use href="#i-train"/></svg></span><span class="t"><b>Gare du Nord</b><span>Arrivées TGV et Eurostar du soir</span></span><span class="score lv-rush">Rush</span></div>
+              <div class="row"><span class="ico" style="color:#0B3B83"><svg aria-hidden="true"><use href="#i-music"/></svg></span><span class="t"><b>Stade de France</b><span>Fin de concert prévue à 23:00</span></span><span class="score lv-chaud">Chaud</span></div>
+              <div class="row"><span class="ico g"><svg aria-hidden="true"><use href="#i-train"/></svg></span><span class="t"><b>Gare de l'Est</b><span>Derniers TGV de l'Est</span></span><span class="score lv-anime">Animé</span></div>
+              <div class="row"><span class="ico g"><svg aria-hidden="true"><use href="#i-moon"/></svg></span><span class="t"><b>Pigalle</b><span>Sorties de bars et de clubs</span></span><span class="score lv-actif">Actif</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="float f1" aria-hidden="true"><span class="score lv-rush">Rush</span><span><b>Gare du Nord</b><span>9 min · en hausse</span></span></div>
+        <div class="float f2" aria-hidden="true"><span class="ico" style="width:36px;height:36px;border-radius:10px;background:#E6ECF6;color:#0B3B83;display:grid;place-items:center"><svg width="18" height="18"><use href="#i-nav"/></svg></span><span><b>Itinéraire lancé</b><span>Waze · Google Maps</span></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FACTS -->
+  <section class="strip" aria-label="En bref">
+    <div class="wrap">
+      <div class="fact"><span class="ic" style="color:#0B3B83"><svg aria-hidden="true"><use href="#i-pin"/></svg></span><span><b>Île-de-France</b><span>Paris et toute la région au lancement</span></span></div>
+      <div class="fact"><span class="ic" style="color:#0B3B83"><svg aria-hidden="true"><use href="#i-radar"/></svg></span><span><b>Plus de 7 500 lieux suivis</b><span>Gares, aéroports, bureaux, hôtels, nuits</span></span></div>
+      <div class="fact"><span class="ic" style="color:#0B3B83"><svg aria-hidden="true"><use href="#i-nav"/></svg></span><span><b>Un appui</b><span>Du scan à l'itinéraire, dans ton GPS habituel</span></span></div>
+    </div>
+  </section>
+
+  <!-- HOW -->
+  <section class="band" id="comment" aria-labelledby="h-comment">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="h-comment">Ne roule plus à vide entre deux courses.</h2>
+        <p>Rezo s'utilise au moment où tu perds le plus d'argent : juste après avoir déposé ton client.</p>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <div class="demo"><div class="done"><div class="ok" style="color:#0B3B83"><svg aria-hidden="true"><use href="#i-check"/></svg></div><b>Course terminée</b><span>Paris 9e · 23:04</span></div></div>
+          <span class="n">1</span>
+          <h3>Termine ta course</h3>
+          <p>Tu déposes ton client. Au lieu d'attendre au hasard, tu ouvres Rezo.</p>
+        </li>
+        <li class="step">
+          <div class="demo"><div class="scanbtn" aria-hidden="true"><i></i><i></i><b>SCAN</b></div></div>
+          <span class="n">2</span>
+          <h3>Appuie sur Scan</h3>
+          <p>Rezo te montre les zones les plus proches et les plus demandées, dans un rayon de 10 km.</p>
+        </li>
+        <li class="step">
+          <div class="demo"><div class="go"><div class="row"><span class="ico" style="color:#0B3B83"><svg aria-hidden="true"><use href="#i-train"/></svg></span><span class="t"><b>Gare du Nord</b><span>9 min · en hausse</span></span><span class="score lv-rush">Rush</span></div><span class="btn">Y aller</span></div></div>
+          <span class="n">3</span>
+          <h3>Suis l'itinéraire</h3>
+          <p>Tu choisis une zone, l'itinéraire s'ouvre dans Waze ou Google Maps. Tu sais où aller, et pourquoi.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- SCORE -->
+  <section class="band dark-band" id="score" aria-labelledby="h-score">
+    <div class="wrap score-grid">
+      <div>
+        <div class="head">
+          <h2 id="h-score">Un niveau de demande, pas une intuition.</h2>
+          <p>Chaque zone reçoit un niveau, d'Actif à Rush, recalculé toutes les 5 minutes. Il combine ce qui fait vraiment monter la demande, au moment précis où tu scannes.</p>
+        </div>
+        <div class="signals">
+          <div class="signal"><div class="ic" style="color:#9DBDF5"><svg aria-hidden="true"><use href="#i-train"/></svg></div><b>Trains et avions</b><p>Les heures de pointe des arrivées en gare et à l'aéroport.</p></div>
+          <div class="signal"><div class="ic" style="color:#9DBDF5"><svg aria-hidden="true"><use href="#i-music"/></svg></div><b>Événements</b><p>Fins de concerts, de matchs et de salons.</p></div>
+          <div class="signal"><div class="ic" style="color:#9DBDF5"><svg aria-hidden="true"><use href="#i-moon"/></svg></div><b>Vie de nuit</b><p>Les sorties de bars et de clubs, selon le jour et l'heure.</p></div>
+          <div class="signal"><div class="ic" style="color:#9DBDF5"><svg aria-hidden="true"><use href="#i-users"/></svg></div><b>Bureaux et hôtels</b><p>Les sorties de bureaux et les départs vers les gares et les aéroports.</p></div>
+        </div>
+      </div>
+      <div class="big" aria-label="Exemple de détail d'une zone">
+        <div class="big-top"><span><b>Gare du Nord</b><span>Paris 10e · à 9 min</span></span><span class="trend"><svg aria-hidden="true"><use href="#i-up"/></svg>En hausse</span></div>
+        <div class="num lv-texte-rush">Rush</div>
+        <div class="bars">
+          <div class="bar"><span>Arrivées de trains</span><em>Pic du soir</em><span class="track"><i style="width:92%"></i></span></div>
+          <div class="bar"><span>Jour et heure</span><em>Vendredi soir</em><span class="track"><i style="width:80%;animation-delay:.15s"></i></span></div>
+          <div class="bar"><span>Événements à proximité</span><em>Fin de concert</em><span class="track"><i style="width:55%;animation-delay:.3s"></i></span></div>
+        </div>
+        <p class="note">Exemple d'écran, données illustratives.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="band" aria-labelledby="h-feat">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="h-feat">Pensé par un chauffeur, pour la route.</h2>
+        <p>Pas de tableau de bord compliqué. Ce qu'il faut, lisible d'un coup d'œil.</p>
+      </div>
+      <div class="feats">
+        <div class="feat"><div class="ic" style="color:#0B3B83"><svg aria-hidden="true"><use href="#i-car"/></svg></div><h3>VTC ou moto-taxi</h3><p>Rezo est fait pour les deux métiers : choisis ton activité dans ton profil.</p></div>
+        <div class="feat"><div class="ic" style="color:#0B3B83"><svg aria-hidden="true"><use href="#i-up"/></svg></div><h3>Ton chiffre d'affaires</h3><p>Ta journée, ta semaine et ton mois en un coup d'œil, avec ton objectif.</p></div>
+        <div class="feat"><div class="ic" style="color:#0B3B83"><svg aria-hidden="true"><use href="#i-users"/></svg></div><h3>Tes courses privées</h3><p>Note tes clients et tes courses perso au même endroit que tes zones.</p></div>
+        <div class="feat"><div class="ic" style="color:#0B3B83"><svg aria-hidden="true"><use href="#i-eye"/></svg></div><h3>Lisible en conduite</h3><p>Gros boutons, fort contraste, un seul geste par écran.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="band price" id="tarif" aria-labelledby="h-tarif">
+    <div class="wrap">
+      <div class="plan">
+        <div>
+          <h3 id="h-tarif">Essaie Rezo 3&nbsp;jours, gratuitement.</h3>
+          <ul>
+            <li><svg aria-hidden="true" style="color:#0B3B83"><use href="#i-check"/></svg>Accès complet au scan et à toutes les zones</li>
+            <li><svg aria-hidden="true" style="color:#0B3B83"><use href="#i-check"/></svg>Le prix de l'abonnement est affiché dans l'app avant validation</li>
+            <li><svg aria-hidden="true" style="color:#0B3B83"><use href="#i-check"/></svg>Résiliable à tout moment depuis ton compte Apple ou Google</li>
+          </ul>
+        </div>
+        <a class="btn" href="#telecharger" data-store-auto>Commencer l'essai</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="band" id="faq" aria-labelledby="h-faq">
+    <div class="wrap">
+      <div class="head c"><h2 id="h-faq">Questions fréquentes</h2></div>
+      <div class="faq">
+        <details><summary>Rezo, c'est pour qui ?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Pour les chauffeurs VTC et moto-taxi indépendants, quelle que soit la plateforme sur laquelle ils travaillent.</p></details>
+        <details><summary>Est-ce que Rezo remplace Uber, Bolt ou Heetch ?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Non. Rezo ne t'envoie pas de courses. Il t'aide à te placer au bon endroit entre deux courses, et tu continues avec tes applis habituelles.</p></details>
+        <details><summary>Ça marche dans quelles villes ?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><p>En Île-de-France au lancement. D'autres villes arriveront ensuite.</p></details>
+        <details><summary>Comment sont calculés les niveaux de demande ?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Ils combinent les heures d'arrivée en gare et à l'aéroport, les fins d'événements, les sorties de bureaux et de soirées, l'heure et le jour. Ils sont recalculés toutes les 5 minutes : Actif, Animé, Chaud, puis Rush quand la demande est la plus forte.</p></details>
+        <details><summary>Comment résilier l'abonnement ?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><p>L'abonnement est géré par Apple ou Google. Sur iPhone : Réglages, ton nom, Abonnements. Sur Android : Google Play, Paiements et abonnements. Si tu résilies au moins 24 h avant la fin des 3 jours d'essai, tu n'es pas prélevé.</p></details>
+        <details><summary>Que faites-vous de ma position ?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Ta position sert à trouver les zones autour de toi. Elle n'est ni revendue ni utilisée pour de la publicité. Tout est détaillé dans la <a href="confidentialite/">politique de confidentialité</a>.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="band cta" id="telecharger" aria-labelledby="h-cta">
+    <svg class="cta-rings" viewBox="0 0 900 900" aria-hidden="true"><g fill="none" stroke="#fff" stroke-opacity=".08" stroke-width="2"><circle cx="450" cy="450" r="160"/><circle cx="450" cy="450" r="260"/><circle cx="450" cy="450" r="360"/><circle cx="450" cy="450" r="440"/></g></svg>
+    <div class="wrap">
+      <h2 id="h-cta">Ton prochain scan t'attend.</h2>
+      <p>Télécharge Rezo et essaie-le 3 jours gratuitement, sans engagement.</p>
+      <div class="stores">
+        <a class="store light" href="#telecharger" data-store="ios"><svg aria-hidden="true"><use href="#i-phone"/></svg><span><small>Télécharger dans</small><b>l'App Store</b></span></a>
+        <a class="store light" href="#telecharger" data-store="android"><svg aria-hidden="true"><use href="#i-play"/></svg><span><small>Disponible sur</small><b>Google Play</b></span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="brand">
+      <a class="logo" href="./"><svg aria-hidden="true"><use href="#i-logo"/></svg>Rezo</a>
+      <p>L'appli des chauffeurs VTC et moto-taxi pour trouver les zones à forte demande.</p>
+    </div>
+    <div>
+      <h4>Rezo</h4>
+      <ul><li><a href="#comment">Comment ça marche</a></li><li><a href="#score">Les niveaux</a></li><li><a href="#faq">FAQ</a></li><li><a href="support/">Support</a></li></ul>
+    </div>
+    <div>
+      <h4>Légal</h4>
+      <ul><li><a href="mentions-legales/">Mentions légales</a></li><li><a href="confidentialite/">Confidentialité</a></li><li><a href="cgu/">Conditions d'utilisation</a></li><li><a href="supprimer-mon-compte/">Supprimer mon compte</a></li></ul>
+    </div>
+    <p class="copy">© 2026 Rezo, édité par KM PART. Rezo n'est affilié à aucune plateforme de VTC.</p>
+  </div>
+</footer>
+
+<script>
+{
+  const top = document.getElementById('top');
+  const onScroll = () => top.classList.toggle('scrolled', window.scrollY > 8);
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  // Sur mobile, les boutons "Télécharger" vont directement au bon store
+  const ua = navigator.userAgent || '';
+  const os = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && 'ontouchend' in document) ? 'ios' : /Android/i.test(ua) ? 'android' : null;
+  if (os) {
+    const link = document.querySelector('[data-store="' + os + '"]');
+    document.querySelectorAll('[data-store-auto]').forEach(a => { a.href = link.href; a.rel = 'noopener'; });
+    document.querySelectorAll('.stores').forEach(s => { const m = s.querySelector('[data-store="' + os + '"]'); if (m) s.prepend(m); });
+  }
+}
+</script>
+<script src="assets/stores.js"></script>
+</body>
+</html>
