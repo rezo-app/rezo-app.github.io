@@ -7,7 +7,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const ADRESSE_SITE = 'https://hamid-1998-a.github.io/rezo/';
+const ADRESSE_SITE = 'https://rezo-app.github.io/';
 const RACINE = path.join(__dirname, '..');
 const ANNEE = new Date().getFullYear();
 const LOGO = '<svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="10" fill="#0B3B83"/><circle cx="17" cy="17" r="3.4" fill="#fff"/><path d="M17 9.5a7.5 7.5 0 0 1 7.5 7.5M17 4.8A12.2 12.2 0 0 1 29.2 17" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M17 24.5A7.5 7.5 0 0 1 9.5 17" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2.6" stroke-linecap="round"/></svg>';
@@ -33,7 +33,6 @@ const page = ({ chemin, titre, description, indexer = true, corps, racine = '../
 <meta name="description" content="${echappe(description)}">
 ${indexer ? '' : '<meta name="robots" content="noindex, follow">\n'}<link rel="canonical" href="${ADRESSE_SITE}${chemin}">
 <meta name="theme-color" content="#0B3B83">
-<link rel="icon" href="${racine}favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="Rezo">
@@ -48,7 +47,7 @@ ${indexer ? '' : '<meta name="robots" content="noindex, follow">\n'}<link rel="c
 <body>
 <header class="top scrolled">
   <div class="wrap">
-    <a class="logo" href="${racine}" aria-label="Rezo, accueil">${LOGO}Rezo</a>
+    <a class="logo" href="${racine}" aria-label="Rezo, accueil">Rezo</a>
     <a class="btn btn-ink btn-sm" href="${racine}#telecharger" style="margin-left:auto">Télécharger</a>
   </div>
 </header>

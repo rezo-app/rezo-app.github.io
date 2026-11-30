@@ -261,3 +261,7 @@ p{margin:0}
 /* ---------- boutons des stores avant la publication ---------- */
 .store[aria-disabled="true"]{cursor:default}
 .store[aria-disabled="true"]:active{transform:none}
+
+/* ---------- bloc « problème » ---------- */
+.citation{font-size:clamp(30px,4vw,46px);line-height:1.1;font-weight:800;letter-spacing:-.03em;color:#fff;margin-bottom:8px}
+.logo{font-size:24px}
