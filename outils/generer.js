@@ -39,6 +39,8 @@ ${indexer ? '' : '<meta name="robots" content="noindex, follow">\n'}<link rel="c
 <meta property="og:title" content="${echappe(titre)}">
 <meta property="og:description" content="${echappe(description)}">
 <meta property="og:image" content="${ADRESSE_SITE}assets/apercu.png">
+<link rel="icon" href="${racine}assets/marque/icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="${racine}assets/marque/icone-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&display=swap" rel="stylesheet">
@@ -47,7 +49,7 @@ ${indexer ? '' : '<meta name="robots" content="noindex, follow">\n'}<link rel="c
 <body>
 <header class="top scrolled">
   <div class="wrap">
-    <a class="logo" href="${racine}" aria-label="Rezo, accueil">Rezo</a>
+    <a class="logo" href="${racine}" aria-label="Rezo, accueil"><img src="${racine}assets/marque/logo.svg" alt="Rezo" width="118" height="26"></a>
     <a class="btn btn-ink btn-sm" href="${racine}#telecharger" style="margin-left:auto">Télécharger</a>
   </div>
 </header>
@@ -57,7 +59,7 @@ ${corps}
 </main>
 <footer class="foot">
   <div class="wrap">
-    <div class="brand"><p style="margin:0">Rezo, l'appli des chauffeurs VTC et moto-taxi pour trouver les zones à forte demande.</p></div>
+    <div class="brand"><a class="logo" href="${racine}"><img src="${racine}assets/marque/logo.svg" alt="Rezo" width="118" height="26"></a><p>Rezo, l'appli des chauffeurs VTC et moto-taxi pour trouver les zones à forte demande.</p></div>
     <div><h4>Rezo</h4><ul><li><a href="${racine}">Accueil</a></li><li><a href="${racine}#faq">FAQ</a></li><li><a href="${racine}support/">Support</a></li></ul></div>
     <div><h4>Légal</h4><ul><li><a href="${racine}mentions-legales/">Mentions légales</a></li><li><a href="${racine}confidentialite/">Confidentialité</a></li><li><a href="${racine}cgu/">Conditions d'utilisation</a></li><li><a href="${racine}supprimer-mon-compte/">Supprimer mon compte</a></li></ul></div>
     <p class="copy">© ${ANNEE} Rezo, édité par KM PART. Rezo n'est affilié à aucune plateforme de VTC.</p>
