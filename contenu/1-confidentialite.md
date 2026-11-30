@@ -1,12 +1,12 @@
 # Politique de confidentialité de Rezo
 
-Dernière mise à jour : [DATE DE MISE EN LIGNE]
+Dernière mise à jour : 30 novembre 2026
 
 Rezo est une application pour les chauffeurs VTC et moto-taxi indépendants. Cette page explique quelles données nous utilisons, pourquoi, combien de temps, et comment exercer tes droits.
 
 ## Qui est responsable de tes données
 
-[NOM DE LA SOCIÉTÉ], [FORME : SAS, EURL…] au capital de [CAPITAL] €, siège : [ADRESSE], SIRET [SIRET].
+KM PART, nom commercial de Bacari Hamid, entrepreneur individuel (EI). Adresse : 9 rue Tronchet, 91120 Palaiseau. SIREN 850 526 245.
 Contact : rezo.app.fr@gmail.com
 
 ## Les données que nous utilisons

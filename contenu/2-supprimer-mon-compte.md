@@ -24,4 +24,4 @@ Envoie un e-mail à **rezo.app.fr@gmail.com** avec l'objet « Suppression de com
 - **Tes factures** : gardées 10 ans, comme l'impose la loi, puis supprimées.
 - **Ton abonnement** : la suppression du compte ne le résilie pas. Résilie-le dans le Play Store : Paramètres du Play Store, Paiements et abonnements, Abonnements, Rezo, Résilier.
 
-Rezo, édité par [NOM DE LA SOCIÉTÉ].
+Rezo, édité par KM PART.

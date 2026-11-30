@@ -1,10 +1,10 @@
 # Conditions d'utilisation de Rezo
 
-Dernière mise à jour : [DATE DE MISE EN LIGNE]
+Dernière mise à jour : 30 novembre 2026
 
 ## 1. Le service
 
-Rezo est une application éditée par [NOM DE LA SOCIÉTÉ] pour les chauffeurs VTC et moto-taxi indépendants. Elle permet de :
+Rezo est une application éditée par KM PART pour les chauffeurs VTC et moto-taxi indépendants. Elle permet de :
 - repérer les zones à forte demande autour de soi ;
 - gérer ses clients privés et ses courses ;
 - suivre son chiffre d'affaires.
@@ -56,4 +56,4 @@ Tu peux supprimer ton compte à tout moment (voir la page « Supprimer mon compt
 
 Ces conditions sont soumises au droit français.
 
-En cas de litige, contacte-nous d'abord à rezo.app.fr@gmail.com pour trouver une solution amiable. Tu peux aussi recourir gratuitement au médiateur de la consommation : [NOM ET SITE DU MÉDIATEUR, si tu en désignes un].
+En cas de litige, contacte-nous d'abord à rezo.app.fr@gmail.com pour trouver une solution amiable.
