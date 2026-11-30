@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Télécharger Rezo</title>
+  <meta name="description" content="Télécharge Rezo sur Google Play ou l’App Store.">
+  
+  <link rel="canonical" href="https://hamid-1998-a.github.io/rezo/telecharger/">
+  <meta name="theme-color" content="#0B3B83">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Rezo">
+  <meta property="og:title" content="Télécharger Rezo">
+  <meta property="og:description" content="Télécharge Rezo sur Google Play ou l’App Store.">
+  <meta property="og:url" content="https://hamid-1998-a.github.io/rezo/telecharger/">
+  <meta property="og:image" content="https://hamid-1998-a.github.io/rezo/assets/apercu.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/style.css">
+
+</head>
+<body>
+  <header class="entete">
+    <div class="conteneur">
+      <a class="marque" href="../"><img src="../assets/logo.svg" alt="" width="32" height="32">Rezo</a>
+      <nav aria-label="Navigation principale">
+        <a class="facultatif" href="../#fonctions">Fonctions</a>
+        <a class="facultatif" href="../#prix">Prix</a>
+        <a href="../#questions">Questions</a>
+      </nav>
+    </div>
+  </header>
+  <script src="../assets/stores.js"></script>
+  <main>
+    <article class="page-texte"><div class="conteneur">
+      <h1>Télécharger Rezo</h1>
+      <p class="accroche">Choisis ton store. Sur téléphone, tu es redirigé automatiquement dès que l’app y est disponible.</p>
+
+          <div class="stores">
+            <a class="bouton bouton-principal" data-store="android" aria-disabled="true">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3.6 2.3a1 1 0 0 0-.4.8v17.8a1 1 0 0 0 .4.8l9.5-9.7L3.6 2.3Zm10.9 8.3 2.7-2.8L5.4 1.1l9.1 9.5Zm0 2.8-9.1 9.5 11.8-6.7-2.7-2.8Zm5.6-4.3-2.6-1.5-3 3 3 3 2.6-1.5a1.7 1.7 0 0 0 0-3Z"/></svg>
+              <span><span class="petit">Bientôt sur</span><span class="grand">Google Play</span></span>
+            </a>
+            <a class="bouton bouton-secondaire" data-store="ios" aria-disabled="true">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.8-3.2-.8-1.6 0-3.1 1-4 2.5-1.7 3-.4 7.3 1.2 9.7.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.5-1-2.5-3.9ZM14 5.4c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4Z"/></svg>
+              <span><span class="petit">Bientôt sur</span><span class="grand">l’App Store</span></span>
+            </a>
+          </div>
+    </div></article>
+    <script>
+      (function () {
+        var stores = window.REZO_STORES || {};
+        var ua = navigator.userAgent || '';
+        var cible = /android/i.test(ua) ? stores.android : /iphone|ipad|ipod/i.test(ua) ? stores.ios : null;
+        if (cible && cible.disponible) window.location.replace(cible.url);
+      })();
+    </script>
+  </main>
+  <footer class="pied">
+    <div class="conteneur">
+      <p>Rezo, l’outil des VTC et moto-taxis. © 2026</p>
+      <nav aria-label="Informations légales">
+        <a href="../confidentialite/">Confidentialité</a>
+        <a href="../cgu/">Conditions d’utilisation</a>
+        <a href="../mentions-legales/">Mentions légales</a>
+        <a href="../supprimer-mon-compte/">Supprimer mon compte</a>
+        <a href="mailto:rezo.app.fr@gmail.com">Contact</a>
+      </nav>
+    </div>
+  </footer>
+  </body>
+</html>

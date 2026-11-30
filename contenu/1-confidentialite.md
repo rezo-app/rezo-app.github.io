@@ -1,0 +1,77 @@
+# Politique de confidentialité de Rezo
+
+Dernière mise à jour : [DATE DE MISE EN LIGNE]
+
+Rezo est une application pour les chauffeurs VTC et moto-taxi indépendants. Cette page explique quelles données nous utilisons, pourquoi, combien de temps, et comment exercer tes droits.
+
+## Qui est responsable de tes données
+
+[NOM DE LA SOCIÉTÉ], [FORME : SAS, EURL…] au capital de [CAPITAL] €, siège : [ADRESSE], SIRET [SIRET].
+Contact : rezo.app.fr@gmail.com
+
+## Les données que nous utilisons
+
+**Ton compte**
+- Ton adresse e-mail et ton nom, si tu te connectes avec Google.
+- Sans connexion Google, un compte invité est créé automatiquement, sans e-mail.
+
+**Ton profil de chauffeur**
+- Prénom, nom, téléphone, activité (VTC ou moto-taxi), secteur.
+- Si tu les renseignes : raison sociale, SIRET, adresse de facturation, numéro de carte professionnelle, modèle et immatriculation du véhicule, photo, logo, objectif de chiffre d'affaires.
+
+**Tes clients et tes courses**
+- Les clients que tu ajoutes : prénom, nom, société, téléphone, e-mail, notes, adresses favorites.
+- Tes courses : adresses de départ, d'arrivée et d'arrêt, date et heure, prix, moyen de paiement, nombre de passagers et de bagages, notes.
+- Tu es responsable des données de tes propres clients. Rezo les conserve pour toi et ne les utilise pour rien d'autre.
+
+**Ta position**
+- Elle est utilisée uniquement pendant l'utilisation de l'app, quand tu lances un scan ou consultes la carte, pour trouver les zones à forte demande autour de toi.
+- Elle n'est pas enregistrée et n'est jamais utilisée en arrière-plan.
+- Tu peux utiliser l'app sans autoriser la localisation.
+
+**Ton abonnement**
+- Le paiement est géré par Google Play : nous ne voyons jamais ta carte bancaire.
+- Nous recevons l'état de ton abonnement (formule, essai, renouvellement, résiliation).
+
+**Tes réglages**
+- Rayon du scan, types de zones affichés, application de navigation, rappels.
+
+## Pourquoi nous les utilisons
+
+- Faire fonctionner l'app : zones à forte demande, gestion de tes clients et de tes courses, chiffre d'affaires. Base légale : l'exécution du service que tu utilises.
+- Gérer ton abonnement. Base légale : le contrat.
+- Respecter nos obligations légales, par exemple la conservation des pièces comptables.
+
+Nous n'affichons aucune publicité, nous ne vendons pas tes données et nous ne te suivons pas sur d'autres applications ou sites.
+
+## Qui y a accès
+
+Uniquement nos prestataires techniques, qui agissent pour notre compte :
+- **Supabase** : hébergement de la base de données, serveurs situés à Francfort (Allemagne, Union européenne).
+- **Google** : connexion avec Google, paiement via Google Play, affichage de la carte (Google Maps).
+- **RevenueCat** (États-Unis) : suivi de l'état des abonnements. Il reçoit un identifiant de compte et l'historique d'achat, pas ton nom ni ta position. Le transfert est encadré par les garanties prévues par le RGPD (clauses contractuelles types).
+
+Quand tu appuies sur « Y aller », l'adresse de la zone est transmise à l'application de navigation que tu as choisie (Waze, Google Maps…), selon ses propres règles de confidentialité.
+
+## Combien de temps
+
+- Tant que ton compte existe.
+- Si tu supprimes ton compte : tes données sont effacées sous 30 jours, sauf les factures, conservées 10 ans comme l'impose la loi, puis supprimées.
+
+## Tes droits
+
+Tu peux à tout moment accéder à tes données, les corriger, les supprimer, les récupérer (dans l'app : Paramètres, Confidentialité et données, « Exporter mes données »), t'opposer à leur utilisation ou en demander la limitation.
+
+Écris-nous à rezo.app.fr@gmail.com. Nous répondons sous un mois.
+
+Si tu n'es pas satisfait de notre réponse, tu peux saisir la CNIL : www.cnil.fr
+
+Pour supprimer ton compte, consulte la page « Supprimer mon compte ».
+
+## Âge
+
+Rezo est réservée aux chauffeurs professionnels de 18 ans et plus.
+
+## Modifications
+
+En cas de changement important, nous te prévenons dans l'app avant qu'il s'applique.
