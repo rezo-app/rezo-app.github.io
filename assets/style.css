@@ -273,3 +273,34 @@ p{margin:0}
 .chip[class*="lv-"]{width:24px;height:24px;padding:0;border-radius:50%}
 .score[class*="lv-"]{min-width:0;width:14px;height:14px;padding:0;border-radius:50%}
 .float .score[class*="lv-"]{width:18px;height:18px}
+
+/* ---------- effets (assets/effets.js) ---------- */
+/* Titre : chaque mot sort du flou */
+.hero h1 .mot{display:inline-block;opacity:0;filter:blur(10px);transform:translateY(8px);animation:sortFlou .7s cubic-bezier(.2,.8,.3,1) both}
+@keyframes sortFlou{to{opacity:1;filter:blur(0);transform:none}}
+
+/* Apparition au défilement */
+.fx .apparait{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.8,.3,1),transform .7s cubic-bezier(.2,.8,.3,1)}
+.fx .apparait.visible{opacity:1;transform:none}
+
+/* Liste du téléphone en cascade */
+.sheet .row.cascade{animation:cascade .5s cubic-bezier(.2,.8,.3,1) both}
+@keyframes cascade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+/* Reflet sur l'offre d'essai */
+.trial,.plan h3{background:linear-gradient(100deg,currentColor 40%,#9DBDF5 50%,currentColor 60%) 0 0/250% 100% no-repeat;-webkit-background-clip:text;background-clip:text;color:inherit}
+.trial{color:var(--ink-2);-webkit-text-fill-color:transparent;animation:reflet 4.5s ease-in-out 1.2s infinite}
+.plan h3{-webkit-text-fill-color:transparent;color:var(--ink);animation:reflet 4.5s ease-in-out 2s infinite}
+@keyframes reflet{0%{background-position:100% 0}40%,100%{background-position:-50% 0}}
+
+/* Téléphone incliné sous la souris */
+.hero .phone{transition:transform .35s cubic-bezier(.2,.8,.3,1);will-change:transform}
+
+/* Halo qui suit la souris */
+.spot{position:relative;isolation:isolate}
+.spot::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(260px circle at var(--sx,50%) var(--sy,50%),rgba(11,59,131,.10),transparent 70%);z-index:-1}
+.dark-band .spot::after{background:radial-gradient(260px circle at var(--sx,50%) var(--sy,50%),rgba(157,189,245,.14),transparent 70%)}
+.spot:hover::after{opacity:1}
+
+/* Moins d'animations demandées : tout est visible tout de suite, sans reflet */
+.fx-reduit .trial,.fx-reduit .plan h3{-webkit-text-fill-color:currentColor;background:none}
