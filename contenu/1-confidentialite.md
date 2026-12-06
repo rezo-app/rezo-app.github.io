@@ -56,7 +56,7 @@ Quand tu appuies sur « Y aller », l'adresse de la zone est transmise à l'appl
 ## Combien de temps
 
 - Tant que ton compte existe.
-- Si tu supprimes ton compte : tes données sont effacées sous 30 jours, sauf les factures, conservées 10 ans comme l'impose la loi, puis supprimées.
+- Si tu supprimes ton compte : tes données sont effacées sous 30 jours.
 
 ## Tes droits
 

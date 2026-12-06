@@ -16,12 +16,12 @@ Envoie un e-mail à **rezo.app.fr@gmail.com** avec l'objet « Suppression de com
 
 - Ton compte et ton profil de chauffeur.
 - Tes clients, leurs adresses et tes notes.
-- Tes courses et ton réseau de chauffeurs.
+- Tes courses.
 - Tes réglages.
+- Les événements que tu suis et l'inscription de ton téléphone aux notifications.
 
 ## Ce qui est conservé
 
-- **Tes factures** : gardées 10 ans, comme l'impose la loi, puis supprimées.
 - **Ton abonnement** : la suppression du compte ne le résilie pas. Résilie-le dans le Play Store : Paramètres du Play Store, Paiements et abonnements, Abonnements, Rezo, Résilier.
 
 Rezo, édité par KM PART.
