@@ -1,6 +1,6 @@
 # Politique de confidentialité de Rezo
 
-Dernière mise à jour : 30 novembre 2026
+Dernière mise à jour : 7 décembre 2026
 
 Rezo est une application pour les chauffeurs VTC et moto-taxi indépendants. Cette page explique quelles données nous utilisons, pourquoi, combien de temps, et comment exercer tes droits.
 
@@ -26,7 +26,7 @@ Contact : rezo.app.fr@gmail.com
 
 **Ta position**
 - Elle est utilisée uniquement pendant l'utilisation de l'app, quand tu lances un scan ou consultes la carte, pour trouver les zones à forte demande autour de toi.
-- Elle n'est pas enregistrée et n'est jamais utilisée en arrière-plan.
+- Elle est envoyée à nos serveurs pour calculer les zones et la météo autour de toi, sans y être enregistrée, et n'est jamais utilisée en arrière-plan.
 - Tu peux utiliser l'app sans autoriser la localisation.
 
 **Ton abonnement**
@@ -36,10 +36,18 @@ Contact : rezo.app.fr@gmail.com
 **Tes réglages**
 - Rayon du scan, types de zones affichés, application de navigation, rappels.
 
+**Les notifications**
+- Si tu les autorises, ton téléphone reçoit un identifiant de notification, que nous enregistrons pour t'envoyer les rappels de courses, le briefing du soir et l'actualité importante.
+- Tu peux les couper à tout moment dans Rezo (Paramètres) ou dans les réglages du téléphone. L'identifiant est effacé avec ton compte.
+
+**Les rapports de plantage**
+- Si l'app plante, un rapport technique est envoyé : modèle et version du téléphone, version de l'app, détail de l'erreur. Il ne contient ni ton nom, ni ton e-mail, ni ta position, ni tes clients.
+
 ## Pourquoi nous les utilisons
 
-- Faire fonctionner l'app : zones à forte demande, gestion de tes clients et de tes courses, chiffre d'affaires. Base légale : l'exécution du service que tu utilises.
+- Faire fonctionner l'app : notifications que tu as activées, zones à forte demande, gestion de tes clients et de tes courses, chiffre d'affaires. Base légale : l'exécution du service que tu utilises.
 - Gérer ton abonnement. Base légale : le contrat.
+- Corriger les plantages et garder l'app fiable. Base légale : notre intérêt légitime à fournir une app qui fonctionne.
 - Respecter nos obligations légales, par exemple la conservation des pièces comptables.
 
 Nous n'affichons aucune publicité, nous ne vendons pas tes données et nous ne te suivons pas sur d'autres applications ou sites.
@@ -49,7 +57,11 @@ Nous n'affichons aucune publicité, nous ne vendons pas tes données et nous ne 
 Uniquement nos prestataires techniques, qui agissent pour notre compte :
 - **Supabase** : hébergement de la base de données, serveurs situés à Francfort (Allemagne, Union européenne).
 - **Google** : connexion avec Google, paiement via Google Play, affichage de la carte (Google Maps).
-- **RevenueCat** (États-Unis) : suivi de l'état des abonnements. Il reçoit un identifiant de compte et l'historique d'achat, pas ton nom ni ta position. Le transfert est encadré par les garanties prévues par le RGPD (clauses contractuelles types).
+- **Expo** (États-Unis) et **Google Firebase** : acheminement des notifications vers ton téléphone. Ils reçoivent l'identifiant de notification et le texte de la notification.
+- **Sentry** (États-Unis) : réception des rapports de plantage décrits plus haut.
+- **RevenueCat** (États-Unis) : suivi de l'état des abonnements. Il reçoit un identifiant de compte et l'historique d'achat, pas ton nom ni ta position.
+
+Les transferts vers les États-Unis (Expo, Sentry, RevenueCat) sont encadrés par les garanties prévues par le RGPD (clauses contractuelles types).
 
 Quand tu appuies sur « Y aller », l'adresse de la zone est transmise à l'application de navigation que tu as choisie (Waze, Google Maps…), selon ses propres règles de confidentialité.
 
