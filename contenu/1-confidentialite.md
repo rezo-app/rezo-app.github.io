@@ -1,6 +1,6 @@
 # Politique de confidentialité de Rezo
 
-Dernière mise à jour : 7 décembre 2026
+Dernière mise à jour : 28 décembre 2026
 
 Rezo est une application pour les chauffeurs VTC et moto-taxi indépendants. Cette page explique quelles données nous utilisons, pourquoi, combien de temps, et comment exercer tes droits.
 
@@ -13,11 +13,13 @@ Contact : rezo.app.fr@gmail.com
 
 **Ton compte**
 - Ton adresse e-mail et ton nom, si tu te connectes avec Google.
-- Sans connexion Google, un compte invité est créé automatiquement, sans e-mail.
+- Ton adresse e-mail, si tu te connectes par e-mail et mot de passe. Le mot de passe est chiffré : personne ne peut le lire, pas même nous.
+- Sans connexion, un compte invité est créé automatiquement, sans e-mail.
 
 **Ton profil de chauffeur**
 - Prénom, nom, téléphone, activité (VTC ou moto-taxi), secteur.
-- Si tu les renseignes : raison sociale, SIRET, adresse de facturation, numéro de carte professionnelle, modèle et immatriculation du véhicule, photo, logo, objectif de chiffre d'affaires.
+- Si tu les renseignes : adresse de facturation, objectif de chiffre d'affaires.
+- Rezo ne demande ni photo, ni accès à tes photos.
 
 **Tes clients et tes courses**
 - Les clients que tu ajoutes : prénom, nom, société, téléphone, e-mail, notes, adresses favorites.
@@ -33,11 +35,16 @@ Contact : rezo.app.fr@gmail.com
 - Le paiement est géré par Google Play : nous ne voyons jamais ta carte bancaire.
 - Nous recevons l'état de ton abonnement (formule, essai, renouvellement, résiliation).
 
+**Tes favoris**
+- Les lieux, secteurs, lignes de transport et événements que tu ajoutes à « Mes favoris », pour t'en rappeler et te prévenir.
+
 **Tes réglages**
-- Rayon du scan, types de zones affichés, application de navigation, rappels.
+- Rayon du scan, types de zones affichés, application de navigation, rappels, choix des notifications.
 
 **Les notifications**
-- Si tu les autorises, ton téléphone reçoit un identifiant de notification, que nous enregistrons pour t'envoyer les rappels de courses, le briefing du soir et l'actualité importante.
+- Si tu les autorises, ton téléphone reçoit un identifiant de notification, que nous enregistrons pour t'envoyer les gros événements du jour, le trafic routier important et l'actualité importante (RER ou métro interrompu, vigilance météo).
+- Les rappels de courses, de clients, d'événements en favori et de fin d'essai sont programmés sur ton téléphone : ils ne passent pas par nos serveurs.
+- Quand tu touches une notification, nous comptons l'ouverture (le type de notification et l'heure), sans la relier à ton compte ni à ton téléphone : cela nous sert seulement à savoir quelles notifications sont utiles.
 - Tu peux les couper à tout moment dans Rezo (Paramètres) ou dans les réglages du téléphone. L'identifiant est effacé avec ton compte.
 
 **Les rapports de plantage**
