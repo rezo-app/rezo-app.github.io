@@ -12,8 +12,8 @@ const RACINE = path.join(__dirname, '..');
 const ANNEE = new Date().getFullYear();
 const LOGO = '<svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="10" fill="#0B3B83"/><circle cx="17" cy="17" r="3.4" fill="#fff"/><path d="M17 9.5a7.5 7.5 0 0 1 7.5 7.5M17 4.8A12.2 12.2 0 0 1 29.2 17" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M17 24.5A7.5 7.5 0 0 1 9.5 17" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2.6" stroke-linecap="round"/></svg>';
 const RETOUR = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>';
-const PLAY = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14.2-8.5a1 1 0 0 0 0-1.72L6.5 2.64A1 1 0 0 0 5 3.5z"/></svg>';
-const TELEPHONE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2.5"/><path d="M12 18h.01"/></svg>';
+const PLAY = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#FBBC04" d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594z"/><path fill="#4285F4" d="M1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924z"/><path fill="#34A853" d="M13.544 10.989l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973z"/><path fill="#EA4335" d="M13.544 13.056l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg>';
+const APPLE = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>';
 
 const echappe = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
@@ -145,10 +145,10 @@ ecrit('telecharger/', page({
   description: "Télécharge Rezo sur Google Play ou l'App Store.",
   indexer: false,
   corps: `<h1>Télécharger Rezo</h1>
-<p class="upd">Sur téléphone, tu es redirigé automatiquement vers ton store dès que l'app y est disponible.</p>
+<p class="upd">Choisis ton store : sur téléphone, tu y es redirigé automatiquement.</p>
 <div class="stores" style="margin:0">
   <a class="store" href="#" data-store="android">${PLAY}<span><small>Disponible sur</small><b>Google Play</b></span></a>
-  <a class="store" href="#" data-store="ios">${TELEPHONE}<span><small>Télécharger dans</small><b>l'App Store</b></span></a>
+  <a class="store" href="#" data-store="ios">${APPLE}<span><small>Télécharger dans</small><b>l'App Store</b></span></a>
 </div>
 <script>
   (function () {
